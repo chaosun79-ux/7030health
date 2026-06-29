@@ -1,0 +1,67 @@
+讓我繼續寫入 V11 的部署步驟、測試清單、以及《Pilot Operations Manual》：
+V11 Pilot Release 完整工程指令與部署方案已生成。
+
+---
+
+## 📋 V11 核心定位
+
+**不是 V10.4。不是增加功能。是第一個可以放進診所收病人的版本。**
+
+目標只有一句話：**Operational First（營運優先）**
+
+---
+
+## 🏗️ 15 個工程指令 (EP-1 ~ EP-15)
+
+| EP | 名稱 | 功能 | 營運價值 |
+|----|------|------|----------|
+| EP-1 | Workflow State Engine | 患者流程狀態機（CHECK_IN → COMPLETED） | Reception 即時掌握每位患者位置 |
+| EP-2 | Reception Dashboard | 即時看板（Drag & Drop、等待時間、顏色標記） | 消除瓶頸，提升週轉率 |
+| EP-3 | Audit Trail | 不可刪除的操作記錄（含鏈式哈希） | 合規、可追溯、防竄改 |
+| EP-4 | Report Lock | 醫師簽署後報告鎖定，修改自動生成 Version 2 | 醫療法律保護 |
+| EP-5 | Clinical Alert Engine | 自動警報（SBP>180、SpO2<90 等），需醫師確認 | 患者安全 |
+| EP-6 | Patient Timeline | 歷史趨勢圖（3/6/12 個月） | 長期追蹤，提升回診意願 |
+| EP-7 | Conversion Dashboard | 會員轉換漏斗（Mini Scan → Membership） | 優化銷售流程 |
+| EP-8 | Daily KPI Dashboard | 創辦人儀表板（營收、轉換率、滿意度） | 數據驅動決策 |
+| EP-9 | Backup System | 每晚自動加密備份，可驗證完整性 | 零數據遺失風險 |
+| EP-10 | Algorithm Version Control | 每次評估記錄算法版本 | 可復現、可回溯 |
+| EP-11 | Doctor Notes | 內部備註 vs 患者備註分離 | 保護醫師專業判斷 |
+| EP-12 | Patient Delivery | 一鍵交付（PDF/Email/WeChat/QR） | 提升患者體驗 |
+| EP-13 | Follow-up Scheduler | 自動推薦 30/60/90/180 天回診 | 提升留存率 |
+| EP-14 | Founder Analytics | 每週自動報告（營收、轉換、留存） | 遠程管理多家診所 |
+| EP-15 | Pilot Validation Mode | 自動計算 10 項 Pilot KPI，達標亮綠燈 | 客觀驗收標準 |
+
+---
+
+## 🎯 Pilot 驗收指標
+
+| 指標 | 目標 |
+|------|------|
+| Mini Scan 完成率 | ≥95% |
+| Mini Scan 時間 | 20-25 分鐘 |
+| 報告生成 | <10 秒 |
+| 會員轉換率 | ≥30% |
+| 回診預約率 | ≥70% |
+| 崩潰率 | <0.5% |
+| 系統可用性 | ≥99% |
+| 患者/醫師/Reception 滿意度 | ≥4.8/5 |
+
+---
+
+## 📖 同等重要的交付物：《Pilot Operations Manual》
+
+包含 9 章完整營運手冊：
+1. 每日開診/閉診 SOP
+2. Reception 操作流程（Check-in → Checkout）
+3. Mini Scan 標準作業（20-25 分鐘）
+4. 醫師報告解讀 SOP（10-15 分鐘）
+5. 會員銷售話術框架（教育優先，絕不推銷）
+6. 異常值處理流程（Clinical Alert Escalation）
+7. 每日/每週/每月 KPI 檢視
+8. 系統備份與災難復原
+9. 員工訓練與能力認證（8 小時 Reception / 4 小時醫師）
+
+---
+
+📥 **下載 V11 Pilot 完整工程指令與營運手冊：**
+
